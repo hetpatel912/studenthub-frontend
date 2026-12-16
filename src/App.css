@@ -1,7 +1,8 @@
+
 .container {
     max-width: 600px;
     margin: 50px auto;
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     text-align: center;
 }
 
@@ -14,12 +15,30 @@ input {
 }
 
 button {
-    padding: 12px 25px;
+    padding: 10px 20px;
+    margin: 5px;
     cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: #2563eb;
+}
+
+button:hover {
+    opacity: 0.85;
 }
 
 .student {
     border: 1px solid gray;
-    padding: 10px;
-    margin: 10px 0;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.edit-btn {
+    background-color: #16a34a;
+}
+
+.delete-btn {
+    background-color: #dc2626;
 }
